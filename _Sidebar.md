@@ -1,1 +1,5 @@
-this is a table of contents
+Table of Contents
+The Why: Onboarding Matters
+Building Blocks of Great Onboarding
+For Managers
+For New Hires
