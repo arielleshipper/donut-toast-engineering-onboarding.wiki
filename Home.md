@@ -21,7 +21,3 @@ _**Some questions to ask yourself about onboarding:**_
 * Are there any processes in place for new engineers today?
 * What has the feedback on the new hire experience been (if any)?
 * How did you feel when you first joined the company? What did you like, and what resources or support do you wish had existed?
-
-Read about the building blocks of great engineering onboarding → 
-
-***
