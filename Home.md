@@ -1,7 +1,7 @@
 # The Why
 ## How to Get Them From First Day to First Commit
 
-A playbook for ramping new eng hires in record time from Donut and Toast.
+A playbook for ramping new eng hires in record time from [Donut](www.donut.com) and [Toast](www.toasttab.com).
 
 What makes for a successful new hire? There are three key indicators: engagement, retention, and productivity. Ultimately, all three impact your ability to succeed and the business’s bottom line.
 
